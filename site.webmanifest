@@ -1,0 +1,21 @@
+{
+  "name": "Eventpe",
+  "short_name": "Eventpe",
+  "description": "Event planning in Hyderabad for 50 to 500 guests",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#7a1f3d",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
