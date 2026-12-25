@@ -558,6 +558,11 @@ button.dish:hover { border-color: var(--marigold); }
 .crumbs a:hover { text-decoration: underline; }
 .svc-hero h1 { font-size: clamp(1.95rem, 8.4vw, 3.3rem); line-height: 1.08; letter-spacing: -.02em; margin-bottom: 14px; max-width: 16em; }
 .svc-hero h1 em { display: block; font-style: italic; color: var(--maroon); font-size: .78em; margin-top: 4px; }
+/* Area and occasion pages: the old H1 <em> now sits outside the H1 as p.tagline.
+   Sized and spaced to match .svc-hero h1 em exactly (.78 of the H1 size, 4px above,
+   the H1's 14px gap below), so the hero looks the same. */
+.area-hero h1 { margin-bottom: 0; }
+.svc-hero .tagline { display: block; font-family: var(--serif); font-weight: 700; font-style: italic; color: var(--maroon); font-size: calc(clamp(1.95rem, 8.4vw, 3.3rem) * .78); line-height: 1.08; letter-spacing: calc(-.02em / .78); margin: 4px 0 14px; max-width: calc(16em / .78); }
 .svc-hero .lead { font-size: 1.04rem; line-height: 1.6; color: #55434a; margin-bottom: 24px; max-width: 36em; }
 .svc-opts { padding-top: 48px; }
 .opt-grid { display: grid; gap: 12px; }
